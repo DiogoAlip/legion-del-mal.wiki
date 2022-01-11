@@ -1,2 +1,2 @@
-> # Su puta mare que buen footer
-* y ahora?
+> ### Aqui debe ir todo lo del footer
+* no se que agragar
